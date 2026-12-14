@@ -232,6 +232,14 @@
         ],
         "青背龙": [
             {
+                "选手": "爱睡觉的周公",
+                "成绩": [
+                    "20''22无伤通天",
+                    "https://www.bilibili.com/video/BV1V3C1zyEQa/?spm_id_from=333.1365.top_right_bar_window_default_collection.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
+                ],
+                "mod": "有数显"
+            },
+            {
                 "选手": "极了无",
                 "成绩": [
                     "21''08无伤神锋",
@@ -244,14 +252,6 @@
                 "成绩": [
                     "22''66无伤通天",
                     "https://www.bilibili.com/video/BV1ySKr6rEuc/?spm_id_from=333.1387.favlist.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
-                ],
-                "mod": "有数显"
-            },
-            {
-                "选手": "爱睡觉的周公",
-                "成绩": [
-                    "25''33无伤通天",
-                    "https://www.bilibili.com/video/BV115bc6XEqU/?spm_id_from=333.1365.top_right_bar_window_default_collection.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
                 ],
                 "mod": "有数显"
             },
@@ -838,20 +838,20 @@
                 "mod": "有数显"
             },
             {
-                "选手": "-荀采-",
-                "成绩": [
-                    "37''78有伤磬槌",
-                    "https://www.bilibili.com/list/ml186104095?spm_id_from=333.1365.0.0&amp;oid=116815007125974&amp;bvid=BV16B7G62Eh2&amp;p=2"
-                ],
-                "mod": "有数显"
-            },
-            {
                 "选手": "市井小羿",
                 "成绩": [
                     "37”86无伤磬槌",
                     "https://www.bilibili.com/video/BV1J35R6sEMD?spm_id_from=333.788.videopod.sections&amp;vd_source=5344151427fdc7683169a99d7e341908"
                 ],
                 "mod": "有数显"
+            },
+            {
+                "选手": "黑神话活地图",
+                "成绩": [
+                    "47”67无伤磬槌",
+                    "https://www.bilibili.com/video/BV1RmCCz3EsF/?vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
+                ],
+                "mod": "无数显"
             }
         ],
         "翠笠武师": [
@@ -870,14 +870,6 @@
                     "https://www.bilibili.com/video/BV1jpVr61EQF/?spm_id_from=333.1365.top_right_bar_window_history.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
                 ],
                 "mod": "有数显"
-            },
-            {
-                "选手": "-荀采-",
-                "成绩": [
-                    "48''84无伤磬槌",
-                    "https://www.bilibili.com/video/BV1uSJX6EEde/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
-                ],
-                "mod": "无数显"
             },
             {
                 "选手": "板砖抹痰拍谁谁残",
@@ -1250,6 +1242,14 @@
                 "mod": "无数显"
             },
             {
+                "选手": "黑神话活地图",
+                "成绩": [
+                    "26''88",
+                    "https://www.bilibili.com/video/BV18kC2zGEbs/?spm_id_from=333.1365.top_right_bar_window_default_collection.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
+                ],
+                "mod": "无数显"
+            },
+            {
                 "选手": "带鱼OoO水中游",
                 "成绩": [
                     "43''77",
@@ -1448,18 +1448,18 @@
                 "mod": "有数显"
             },
             {
-                "选手": "焉灿",
+                "选手": "鸡腿嗷",
                 "成绩": [
-                    "1'21''70有伤磬槌",
-                    "https://www.bilibili.com/video/BV1dQx364EYt/?vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0#reply318413350241"
+                    "1'21''65有伤磬槌",
+                    "https://www.bilibili.com/video/BV1VQCCzzER7/?spm_id_from=333.1365.list.card_archive.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
                 ],
                 "mod": "有数显"
             },
             {
-                "选手": "鸡腿嗷",
+                "选手": "焉灿",
                 "成绩": [
-                    "1'22''83有伤磬槌",
-                    "https://www.bilibili.com/video/BV12c426GEKe/?spm_id_from=333.1387.favlist.content.click&amp;vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0"
+                    "1'21''70有伤磬槌",
+                    "https://www.bilibili.com/video/BV1dQx364EYt/?vd_source=c36a87d6b40e8ba3f7a1058341c4e8f0#reply318413350241"
                 ],
                 "mod": "有数显"
             },
