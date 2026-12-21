@@ -1,6 +1,42 @@
 @import 'slide-enter.css';
 
 
+/* footer filings */
+.VPFooter .footer-filings {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+}
+
+.VPFooter .footer-filings a {
+  white-space: nowrap;
+}
+
+.VPFooter .footer-filings__separator {
+  display: none;
+}
+
+.VPFooter .footer-filings__police {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (min-width: 30rem) {
+  .VPFooter .footer-filings {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .VPFooter .footer-filings__separator {
+    display: block;
+    width: 1px;
+    height: 1em;
+    background-color: var(--vp-c-divider);
+  }
+}
+
 /* home */
 :root {
   --vp-home-hero-name-color: transparent;

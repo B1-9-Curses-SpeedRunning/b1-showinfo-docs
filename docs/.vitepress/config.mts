@@ -61,7 +61,14 @@ export default defineConfig({
     },
 
     footer: {
-      message: '<a href="https://beian.miit.gov.cn/">蜀 ICP 备 2024088070 号</a>',
+      message: `<span class="footer-filings">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">蜀ICP备2024088070号</a>
+        <span class="footer-filings__separator" aria-hidden="true"></span>
+        <a class="footer-filings__police" href="https://beian.mps.gov.cn/#/query/webSearch?code=51019002011222" target="_blank" rel="noopener noreferrer">
+          <img src="/assets/mps.png" alt="" width="16" height="16">
+          川公网安备51019002011222号
+        </a>
+      </span>`,
       copyright: 'Copyright © 2025-present <a href="https://davidingplus.cn/">DavidingPlus</a>'
     }
   },
